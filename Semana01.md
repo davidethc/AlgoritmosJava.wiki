@@ -1,36 +1,53 @@
-Capítulo 1: Fundamentos Iniciales (Basado en Brassard & Bratley, 2006)
-¿Qué es un Algoritmo?
-Un algoritmo se define como una secuencia finita de instrucciones claras y precisas destinadas a resolver un problema determinado. La claridad y exactitud en cada paso son clave para su funcionamiento correcto.
+# 📘 Semana 1 - Fundamentos de Algoritmos y Estructuras de Datos
 
-Estructuras de Información
-Para ejecutar algoritmos, se requiere una forma organizada de manejar los datos. Aquí se introducen las estructuras más comunes utilizadas en programación:
+> Basado en *Brassard & Bratley, 2006*
 
-Arreglos
+---
 
-Listas enlazadas
+## 🔢 ¿Qué es un Algoritmo?
 
-Pilas (Stacks)
+Un **algoritmo** es una secuencia finita de pasos bien definidos que resuelven un problema específico. Debe ser claro, preciso y determinístico.
 
-Colas (Queues)
+### ✅ Características:
+- Finito (termina en algún momento).
+- Preciso (cada paso es claro).
+- Efectivo (resuelve el problema).
 
-Evaluación de Algoritmos
-La eficiencia de un algoritmo se mide principalmente por el tiempo de ejecución y el uso de memoria. Para esto, se emplean notaciones matemáticas que permiten describir su comportamiento:
+---
 
-O(grande): Representa el peor escenario posible.
+## 💾 Estructuras de Datos Básicas
 
-Θ (Theta): Indica el comportamiento promedio.
+Los algoritmos manipulan datos a través de **estructuras de datos**, que permiten organizar la información eficientemente.
 
-Ω (Omega): Describe el mejor caso.
+### 🔹 Principales estructuras:
 
-Estrategias de Construcción de Algoritmos
-El diseño de algoritmos efectivos puede apoyarse en varias técnicas reconocidas:
+- **Arrays**: Colección de elementos en posiciones contiguas.
+- **Listas**: Elementos conectados mediante referencias (listas enlazadas).
+- **Pilas (Stacks)**: Acceso LIFO (último en entrar, primero en salir).
+- **Colas (Queues)**: Acceso FIFO (primero en entrar, primero en salir).
 
-Técnica de "Dividir y Vencer"
+### ☕ Ejemplo en Java: Uso de Array y Stack
 
-Programación dinámica
+```java
+import java.util.Stack;
 
-Enfoque codicioso
+public class EstructuraDemo {
+    public static void main(String[] args) {
+        // Array simple
+        int[] numeros = {10, 20, 30};
+        System.out.println("Array:");
+        for (int num : numeros) {
+            System.out.println(num);
+        }
 
-Cierre
-Este capítulo introduce los pilares fundamentales en el estudio de algoritmos y estructuras de datos. Comprender estos conceptos es esencial para abordar desafíos computacionales y mejorar el rendimiento del software, sentando el camino para temáticas más avanzadas.
-
+        // Pila (Stack)
+        Stack<String> pila = new Stack<>();
+        pila.push("A");
+        pila.push("B");
+        pila.push("C");
+        System.out.println("\nPila:");
+        while (!pila.isEmpty()) {
+            System.out.println(pila.pop());
+        }
+    }
+}
