@@ -1,3 +1,9 @@
+Codificar el algoritmo de Fibonacci
+Identificar las recurrencias
+Obtener la ecuación general
+Demostrar
+
+
 public class Fibonacci {
 
     public static int fibonacci(int n) {
