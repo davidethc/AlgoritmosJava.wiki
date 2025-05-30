@@ -24,3 +24,7 @@ public class Fibonacci {
         System.out.println("Fibonacci de " + n + " es: " + fibonacci(n));
     }
 }
+
+
+
+<img width="418" alt="image" src="https://github.com/user-attachments/assets/db340274-1323-43e6-bda7-6f1131671ca7" />
